@@ -24,19 +24,22 @@ interface Chargeable {
 
 abstract class Vehicle {
   # make : String
+  # speed : int
   + Vehicle(make : String)
-  + maxSpeed() : int
+  + getMake() : String
+  + {abstract} move() : void
 }
 
 class Car {
+  - numDoors : int
   + Car(make : String)
-  + maxSpeed() : int
+  + move() : int
 }
 
 class ElectricCar {
   - batteryLevel : int
   + ElectricCar(make : String)
-  + maxSpeed() : int
+  + move() : int
   + charge() : void
 }
 
