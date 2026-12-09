@@ -5,6 +5,7 @@ public class Rectangle {
 
   /**
    * Creates a rectangle with the given width and height.
+   *
    * @param width the width of this rectangle
    * @param height the height of this rectangle
    */
@@ -34,6 +35,7 @@ public class Rectangle {
 
   /**
    * Whether this rectangle has a larger area than {@code other}.
+   *
    * @param other the rectangle to compare with
    * @return true if this area is greater than other's area
    */
